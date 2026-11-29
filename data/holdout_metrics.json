@@ -1,0 +1,31 @@
+{
+  "test_year": 2024,
+  "training_rows": 308,
+  "test_rows": 113,
+  "training_companies": 29,
+  "test_companies": 29,
+  "fitted_clusters": [
+    0,
+    1
+  ],
+  "models": {
+    "baseline": {
+      "mae_krw": 63939681638.548676,
+      "rmse_krw": 158272011755.32812,
+      "r2": 0.9951656230894572,
+      "direction_accuracy": 0.0
+    },
+    "global": {
+      "mae_krw": 59341053699.18918,
+      "rmse_krw": 113685816376.97401,
+      "r2": 0.9975057221422549,
+      "direction_accuracy": 0.5575221238938053
+    },
+    "cluster": {
+      "mae_krw": 61099750300.65772,
+      "rmse_krw": 130717213390.60988,
+      "r2": 0.9967024011427261,
+      "direction_accuracy": 0.5752212389380531
+    }
+  }
+}
